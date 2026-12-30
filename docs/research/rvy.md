@@ -7,9 +7,10 @@ RVY provides free assistive devices to older people with age-related difficultie
 
 All the following official sources were opened on 2026-12-30.
 
-- [RVY guidelines][rules], especially sections 3–5 and 9 and Annexure I. This is the older BPL-only text. The 2024 upload path does not establish a revision date.
+- [RVY guidelines][rules], especially sections 3–5 and 9 and Annexure I. The BPL-only condition is out of date. The ministry's [1 August 2023 reply][revision] says the **2020–21 revision** extended RVY to seniors with a monthly income of up to ₹15,000.
 - Ministry of Social Justice and Empowerment replies of [2 February 2022][devices], [26 July 2022][earnings] and [24 March 2026, Annexure I][family] ([Hindi version][family-hi]).
 - Press Information Bureau backgrounders of [12 July 2023][individual], [28 October 2025, p. 5][delivery] and [27 October 2026, RVY section][current].
+- The [Implementing Agencies directory][agencies] and the Department of Empowerment of Persons with Disabilities' [11 December 2026 year-end review][count] for walk-in centres.
 - The government's [ARJUN portal][portal], [About Us][about], [Registration][registration] and [Downloads][downloads] pages, and the [Beneficiary Registration User Manual, version 2.0][manual]. The RVY instructions are on pp. 10–12. The earlier instructions for ADIP are for a different scheme.
 
 ## Verified values
@@ -27,8 +28,8 @@ All the following official sources were opened on 2026-12-30.
 
 | Source | Wording and consequence |
 |---|---|
-| [Guidelines §§3 and 9(ii)][rules] and [registration manual, p. 2][manual] | Both describe BPL eligibility only. The manual says applicants must belong to a BPL family and should hold a valid BPL card. |
-| [2 February 2022][devices] and [28 October 2025, p. 5][delivery] | BPL **or** monthly income not exceeding ₹15,000. Neither defines the income unit. |
+| [Guidelines §§3 and 9(ii)][rules] and [registration manual, p. 2][manual] | The manual repeats the original BPL-only condition and mentions a valid BPL card. The [2020–21 revision][revision] superseded that condition. |
+| [2 February 2022][devices], [1 August 2023][revision] and [28 October 2025, p. 5][delivery] | BPL **or** monthly income not exceeding ₹15,000. These sources do not say whose income counts. |
 | [26 July 2022][earnings] | BPL or seniors who “earn less than 15000/- per month”. This would exclude exactly ₹15,000 on that route. |
 | [12 July 2023][individual] | Either BPL **or** “he/ she has income up to Rs. 15,000” a month. This points to the person's income and includes equality. |
 | [24 March 2026, Annexure I][family] | “below poverty line **and** with the **family income** not exceeding to Rs. 15,000/-per month”. The [Hindi release][family-hi] also refers to family income but says “15 हजार रुपये प्रति माह से कम” (less than ₹15,000 a month). The two versions differ at the boundary. |
@@ -37,7 +38,7 @@ The [October 2026 update][current] confirms that RVY operates but does not resol
 
 ## How to apply
 
-- **Walk in.** The [portal][portal] directs seniors to the nearest implementing agency. A rehabilitation professional checks the papers, assesses the person and prescribes the device. ALIMCO is the [implementing agency][about]. The portal links to [Find Nearest ALIMCO Centre][centres]. That directory did not load on 2026-12-30, so I could not verify which locations assess RVY applicants. The portal lists **1800 180 5129** as ALIMCO's toll-free number. Check the location and papers before travelling.
+- **Walk in.** Search the portal's [Implementing Agencies][agencies] page for `PMD-VK`, then select your state. The [October 2026 update][current] identifies these as RVY walk-in centres. On 2026-12-30, **135 of 434** entries had names starting with “PMD-VK”. All 135 had addresses and most had phone numbers. Call the centre or [ALIMCO's toll-free number][portal] **1800 180 5129** before travelling to check the assessment day and papers needed. At the centre, a [rehabilitation professional][portal] checks the papers, assesses the person and prescribes the device.
 - **Register online.** On the [portal][portal], “Register Now” opens [Registration][registration]. The [manual, pp. 10–12][manual] says to choose RVY, verify a mobile number by one-time password, enter personal details, select a centre and device, enter Aadhaar and submit. The applicant gets a registration number and document list by SMS and still visits the centre. I checked the link and instructions without entering personal data or submitting the form.
 - **Attend a camp.** ALIMCO and the district publicise assessment camps. Assessment and distribution can happen on different days. The assessment team issues a token listing the prescribed devices. [Guidelines, Annexure I, phases 1 and 2][rules]. The [2026 update][current] confirms camps still operate.
 
@@ -48,8 +49,9 @@ The [October 2026 update][current] confirms that RVY operates but does not resol
 
 ## Could NOT verify
 
-- A current operative order settling BPL **and/or** income, whose income is counted, who belongs to the family, and whether exactly ₹15,000 qualifies. The [2021–26 AVYAY document][avyay] linked by PIB and the [senior welfare RVY page][scw] did not open on 2026-12-30. I could not confirm whether the older repeat period, paperwork or device cost limits have changed.
-- A working RVY-specific walk-in directory or national camp calendar. A listing for repairs alone is insufficient evidence of an assessment centre.
+- Which income test applies today, whose income counts, who belongs to the family and whether exactly ₹15,000 qualifies. The first documents to check are ALIMCO's [revised RVY scheme for 2020–21][revised-rvy] and the ministry's [AVYAY Guidelines][avyay-guidelines]. Both returned HTTP 503 on 2026-12-30.
+- Whether the older repeat period, paperwork or device cost limits have changed. The [2021–26 AVYAY document][avyay] linked by PIB and the [senior welfare RVY page][scw] also did not open on 2026-12-30.
+- Which PMD-VKs are open and assessing RVY applicants on a given day. The [11 December 2026 review][count] reports **115** centres. The [portal][agencies] listed **135** on 30 December. I could not reconcile the counts. The separate [Find Nearest ALIMCO Centre][centres] directory did not load on 2026-12-30. I found no national camp calendar. A listing for repairs alone does not confirm that a centre offers assessments.
 
 ## Unverified values seen on non-government sources (DO NOT ENCODE)
 
@@ -63,15 +65,20 @@ None used.
 [devices]: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1794768&reg=48&lang=2
 [earnings]: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1844991
 [individual]: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1938996
+[revision]: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1944673
 [delivery]: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251028678601.pdf
 [family]: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244485
 [family-hi]: https://pib.gov.in/PressReleasePage.aspx?PRID=2244639
 [current]: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2328814&reg=48&lang=2
+[count]: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348476&reg=48&lang=1
 [portal]: https://adip.depwd.gov.in/
+[agencies]: https://adip.depwd.gov.in/implementing-agencies
 [about]: https://adip.depwd.gov.in/about
 [registration]: https://adip.depwd.gov.in/mosjeApp/orp.html
 [downloads]: https://adip.depwd.gov.in/downloads
 [manual]: https://adip.depwd.gov.in/files/UserManual.pdf
 [centres]: https://alimco.in/ALIMCOCenters
+[revised-rvy]: https://alimco.in/WriteReadData/UserFiles/file/Revised-RVYScheme2020-21NVAT.pdf
+[avyay-guidelines]: https://scw.dosje.gov.in/public/uploads/documents/AVYAY%20Guidelines.pdf
 [avyay]: <https://scw.dosje.gov.in/public/uploads/documents/AVYAY%20Scheme%20document%20FY%202021-26%20(including%20IPSrC%20scheme).pdf>
 [scw]: https://scw.dosje.gov.in/rashtriya-vayoshri-yojana
